@@ -43,6 +43,7 @@ AI Agent Connections:
 - Simple Memory
 
 ## 📸 Workflow Screenshot
+![WhatsApp AI Workflow](whatsapp-workflow.png)
 
 See the workflow screenshot in the `screenshots` folder.
 
