@@ -45,8 +45,6 @@ AI Agent Connections:
 ## 📸 Workflow Screenshot
 ![WhatsApp AI Workflow](whatsapp-workflow.png)
 
-See the workflow screenshot in the `screenshots` folder.
-
 ## 🚀 Project Status
 
 Successfully built and tested locally using Meta's WhatsApp test number.
