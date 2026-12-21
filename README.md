@@ -57,4 +57,4 @@ API keys, access tokens, and private credentials are not included in this reposi
 
 **Faiz Ahmed Khan**
 
-GitHub: https://github.com/Khanfaizigithub
+GitHub: https://github.com/Khanfaizi
